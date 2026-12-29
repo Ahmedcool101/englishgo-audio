@@ -7,6 +7,7 @@
   "Present simple": ["present-simple", 445],
   "Present continuous": ["present-continuous", 437],
   "Past simple": ["past-simple", 488],
+  "Was and were": ["was-were", 473],
   "Can and can't": ["can", 330],
   "Going to": ["going-to", 158]
 }
