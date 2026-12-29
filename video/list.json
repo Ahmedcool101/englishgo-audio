@@ -4,5 +4,7 @@
   "Plural nouns": ["plurals", 293],
   "This, that, these, those": ["this-that", 296],
   "There is and there are": ["there-is", 313],
+  "Present simple": ["present-simple", 445],
+  "Present continuous": ["present-continuous", 437],
   "Going to": ["going-to", 158]
 }
